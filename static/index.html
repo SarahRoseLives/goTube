@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>OBS Stream Player</title>
+  <meta charset="utf-8">
+  <link href="https://vjs.zencdn.net/8.10.0/video-js.css" rel="stylesheet" />
+  <style>
+    body { background: #181818; color: #fff; text-align: center; font-family: sans-serif; }
+    .video-container { max-width: 800px; margin: 2em auto; }
+  </style>
+</head>
+<body>
+  <h1>OBS Stream Web Player</h1>
+  <div class="video-container">
+    <video id="my-video" class="video-js vjs-default-skin" controls preload="auto"
+      width="800" height="450" data-setup="{}">
+      <source src="/hls/stream.m3u8" type="application/x-mpegURL" />
+      Your browser does not support HLS playback.
+    </video>
+  </div>
+  <script src="https://vjs.zencdn.net/8.10.0/video.min.js"></script>
+</body>
+</html>
